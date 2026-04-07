@@ -1,0 +1,8 @@
+Example intentional bad change for the failure-recovery lab:
+
+- Original intent: "Update Add to support negative numbers correctly."
+- Bad implementation: change Add(a, b) to return a - b.
+
+Visible fallout:
+- go test ./... fails immediately
+- go run . prints the wrong result
